@@ -60,18 +60,21 @@
       <!-- card section -->
       <section class="min-h-[200px] grid grid-cols-3 gap-4 p-3 mt-5">
         <div
+          id="add-money-btn"
           class="border-2 border-gray-300 rounded-xl flex flex-col justify-center items-center"
         >
           <img src="./assets/wallet1.png" alt="" />
           <h2 class="text-gray-700">Add Money</h2>
         </div>
         <div
+          id="cash-out-btn"
           class="border-2 border-gray-300 rounded-xl flex flex-col justify-center items-center"
         >
           <img src="./assets/send1.png" alt="" />
           <h2 class="text-gray-700">Cash Out</h2>
         </div>
         <div
+          id="transfer-money-btn"
           class="border-2 border-gray-300 rounded-xl flex flex-col justify-center items-center"
         >
           <img src="./assets/money1.png" alt="" />
@@ -98,9 +101,13 @@
       </section>
     </header>
     <!-- form section -->
-    <section class="max-w-lg mx-auto mt-8 pb-30">
+    <section
+      id="add-money-section"
+      class="max-w-lg mx-auto mt-8 pb-30"
+      style="display: none"
+    >
       <div>
-        <h1 class="font-bold mb-4">Add Money</h1>
+        <h1 class="font-bold ml-3 mb-4">Add Money</h1>
         <form class="bg-white rounded-3xl p-8">
           <div>
             <h1 class="font-semibold">Select A Bank</h1>
@@ -150,6 +157,101 @@
             id="btn-add-money"
           >
             Add Money
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- cash out section -->
+    <section
+      id="cash-out-section"
+      class="max-w-lg mx-auto mt-8 pb-30"
+      style="display: none"
+    >
+      <div>
+        <h1 class="font-bold ml-3 mb-4">Cash Out</h1>
+        <form class="bg-white rounded-3xl p-8">
+          <div class="mt-5">
+            <label class="font-semibold" for="">Agent Number</label><br />
+            <input
+              type="text"
+              placeholder="Enter 11 digit account number"
+              class="input bg-[#f4f5f7] mt-3 rounded-3xl w-full"
+              id="account-number1"
+            />
+          </div>
+
+          <div class="mt-5">
+            <label class="font-semibold" for="">Amount</label><br />
+            <input
+              type="text"
+              placeholder="Add Amount to withdraw"
+              class="input bg-[#f4f5f7] mt-3 rounded-3xl w-full"
+              id="add-amount"
+            />
+          </div>
+
+          <div class="mt-5">
+            <label class="font-semibold" for="">Pin Number</label><br />
+            <input
+              type="text"
+              placeholder="Enter 4 digit pin number"
+              class="input bg-[#f4f5f7] mt-3 rounded-3xl w-full"
+              id="add-pin1"
+            />
+          </div>
+          <button
+            class="btn bg-[#0874f2] text-white mt-5 w-full rounded-3xl"
+            id="btn-withdraw"
+          >
+            Withdraw Money
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- transfer money section -->
+    <section
+      id="transfer-money-section"
+      class="max-w-lg mx-auto mt-8 pb-30"
+      style="display: none"
+    >
+      <div>
+        <h1 class="font-bold ml-3 mb-4">Transfer Money</h1>
+        <form class="bg-white rounded-3xl p-8">
+          <div class="mt-5">
+            <label class="font-semibold" for="">User Account Number</label
+            ><br />
+            <input
+              type="text"
+              placeholder="Enter 11 digit account number"
+              class="input bg-[#f4f5f7] mt-3 rounded-3xl w-full"
+              id="account-number2"
+            />
+          </div>
+
+          <div class="mt-5">
+            <label class="font-semibold" for="">Amount</label><br />
+            <input
+              type="text"
+              placeholder="Enter amount to transfer"
+              class="input bg-[#f4f5f7] mt-3 rounded-3xl w-full"
+              id="add-amount"
+            />
+          </div>
+
+          <div class="mt-5">
+            <label class="font-semibold" for="">Pin Number</label><br />
+            <input
+              type="text"
+              placeholder="Enter 4 digit pin number"
+              class="input bg-[#f4f5f7] mt-3 rounded-3xl w-full"
+              id="add-pin2"
+            />
+          </div>
+          <button
+            class="btn bg-[#0874f2] text-white mt-5 w-full rounded-3xl"
+            id="btn-send-Now"
+          >
+            Send Now
           </button>
         </form>
       </div>
