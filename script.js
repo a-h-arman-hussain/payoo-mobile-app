@@ -14,7 +14,7 @@ document.getElementById("btn-login").addEventListener("click", function (e) {
     mobileNumberValueConvert === mobileNumber &&
     pinNumberValueConvert === pinNumber
   ) {
-    window.location.href = "./tea.html";
+    window.location.href = "./home.html";
   } else {
     alert("Invalid credentials");
   }
